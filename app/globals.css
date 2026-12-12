@@ -1,26 +1,40 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ink: #1b2a41;
+  --color-ink-deep: #0f1a2b;
+  --color-ink2: #46556b;
+  --color-brass: #8a5a14;
+  --color-brass-soft: #c79a4a;
+  --color-brassl: #f3ebdd;
+  --color-paper: #f7f9fc;
+  --color-line: #d8dfe9;
+  --color-mist: #eaf0f7;
+  --color-sage: #dce8e1;
+  --font-sans: var(--font-body);
+  --font-serif: var(--font-head);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* Base styles live in the base layer so Tailwind utilities (text-2xl etc.) can override them. */
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+  body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body), system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.65; }
+  h1, h2, h3 { font-family: var(--font-head), Georgia, serif; font-weight: 500; line-height: 1.12; letter-spacing: -0.012em; text-wrap: balance; }
+  h1 { font-size: clamp(2.4rem, 5.2vw, 4.1rem); }
+  h2 { font-size: clamp(1.8rem, 3.2vw, 2.5rem); }
+  h3 { font-size: 1.35rem; }
+  :focus-visible { outline: 3px solid var(--color-brass); outline-offset: 3px; }
+  summary { list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  details[open] summary .chev { transform: rotate(180deg); }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* One entrance: the hero illustration settles in on first load. */
+@keyframes settle { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+.hero-art { animation: settle 0.7s ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero-art { animation: none; }
+  * { transition: none !important; }
 }
