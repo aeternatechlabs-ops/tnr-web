@@ -93,7 +93,7 @@ export const areas: Area[] = [
 export const levels = [
   { t: "Lower courts", d: "Civil suits and first-level proceedings." },
   { t: "District and Sessions courts", d: "Appeals and larger civil and criminal matters." },
-  { t: "High Court", d: "Appeals, revisions and writ petitions." },
+  { t: "Karnataka High Court", d: "Appeals, revisions and writ petitions in Bangalore." },
 ];
 
 export const reminders = [
@@ -119,15 +119,15 @@ export const commitments = [
 
 // Sample figures and reviews for the demo. Replace with confirmed details before launch.
 export const stats = [
-  { n: "18+", t: "Years of practice" },
-  { n: "1,200+", t: "Matters handled" },
-  { n: "3", t: "Court levels" },
+  { end: 18, suffix: "+", t: "Years of practice" },
+  { end: 1200, suffix: "+", t: "Matters handled" },
+  { end: 3, suffix: "", t: "Court levels" },
 ];
 
 export const testimonials = [
-  { q: "They explained every step of the partition suit in plain words and told me each hearing date well in advance.", n: "R. Srinivas", r: "Property matter, Hyderabad" },
-  { q: "The title opinion was clear and arrived on the day promised. We bought the flat with confidence.", n: "Lakshmi P.", r: "Legal opinion, Secunderabad" },
-  { q: "Our shareholder agreement was drafted quickly, and each clause was walked through with both founders.", n: "Arjun M.", r: "Corporate drafting, Hyderabad" },
+  { q: "They explained every step of the partition suit in plain words and told me each hearing date well in advance.", n: "R. Srinivas", r: "Property matter, Bangalore" },
+  { q: "The title opinion was clear and arrived on the day promised. We bought the flat with confidence.", n: "Lakshmi P.", r: "Legal opinion, Bangalore" },
+  { q: "Our shareholder agreement was drafted quickly, and each clause was walked through with both founders.", n: "Arjun M.", r: "Corporate drafting, Bangalore" },
 ];
 
 export const faq = [

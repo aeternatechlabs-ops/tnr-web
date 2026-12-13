@@ -1,12 +1,19 @@
 import type { Metadata } from "next";
-import { BadgeCheck, UserRound } from "lucide-react";
-import ChambersIllustration from "@/components/ChambersIllustration";
+import Image from "next/image";
+import { BadgeCheck } from "lucide-react";
 import CtaBand from "@/components/CtaBand";
 import PageIntro from "@/components/PageIntro";
 import { commitments, journey } from "@/lib/content";
 import { wrap } from "@/lib/ui";
+import vidhanaSoudha from "@/public/images/vidhana-soudha.jpg";
 
-export const metadata: Metadata = { title: "About", description: "How a matter runs at TNR Law Associates and what the firm commits to." };
+export const metadata: Metadata = { title: "About", description: "How a matter runs at TNR Law Associates and what the firm commits to. Based in Bangalore, Karnataka." };
+
+const team = [
+  { role: "Managing Partner", img: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80", alt: "Managing Partner placeholder photo" },
+  { role: "Partner", img: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&q=80", alt: "Partner placeholder photo" },
+  { role: "Senior Advocate", img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&q=80", alt: "Senior Advocate placeholder photo" },
+];
 
 export default function About() {
   return (
@@ -14,7 +21,16 @@ export default function About() {
       <PageIntro title="About TNR Law Associates" lead="A law firm for property disputes and legal documents, appearing from the lower courts to the High Court." />
       <section className="py-14 md:py-16">
         <div className={`${wrap} grid items-center gap-10 lg:grid-cols-2 lg:gap-16`}>
-          <ChambersIllustration />
+          <figure className="overflow-hidden rounded-2xl">
+            <Image
+              src={vidhanaSoudha}
+              alt="Vidhana Soudha, Bangalore — the granite neo-Dravidian Karnataka state legislature building"
+              placeholder="blur"
+              sizes="(min-width: 1024px) 560px, 100vw"
+              className="aspect-[16/9] w-full object-cover object-center"
+            />
+            <figcaption className="mt-2 text-sm text-ink2">Vidhana Soudha, Bangalore — the seat of Karnataka law.</figcaption>
+          </figure>
           <div>
             <h2>Our commitments</h2>
             <ul className="mt-6 border-t border-line">
@@ -45,13 +61,21 @@ export default function About() {
       <section className="py-14 md:py-16">
         <div className={wrap}>
           <h2>Our advocates</h2>
-          <p className="mt-3 max-w-[60ch] text-ink2">Profiles appear here once the firm has confirmed what it may publish under the Bar Council of India rules.</p>
+          <p className="mt-3 max-w-[60ch] text-ink2">Demo photos shown for review. Names, enrolment numbers and qualifications will be confirmed before launch.</p>
           <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {["Managing partner", "Partner", "Advocate"].map((r) => (
-              <li key={r} className="rounded-2xl border border-dashed border-[#8a97aa] bg-white p-6">
-                <span className="grid size-16 place-items-center rounded-full bg-mist text-ink2"><UserRound className="size-8" aria-hidden /></span>
-                <h3 className="mt-4 text-xl">{r}</h3>
-                <p className="text-ink2">Name, enrolment number and qualifications to be added.</p>
+            {team.map((m) => (
+              <li key={m.role} className="rounded-2xl border border-line bg-white p-6">
+                <div className="overflow-hidden rounded-xl">
+                  <Image
+                    src={m.img}
+                    alt={m.alt}
+                    width={400}
+                    height={400}
+                    className="aspect-square w-full object-cover object-top"
+                  />
+                </div>
+                <h3 className="mt-4 text-xl">{m.role}</h3>
+                <p className="text-ink2">Name and enrolment number to be confirmed.</p>
               </li>
             ))}
           </ul>

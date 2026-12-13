@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(site),
   openGraph: { siteName: "TNR Law Associates", type: "website", locale: "en_IN" },
   title: { default: "TNR Law Associates | Property litigation, legal opinion and drafting", template: "%s | TNR Law Associates" },
-  description: "TNR Law Associates handles property litigation, legal opinions, legal drafting and corporate drafting, from lower courts to the High Court.",
+  description: "TNR Law Associates handles property litigation, legal opinions, legal drafting and corporate drafting in Bangalore, from lower courts to the Karnataka High Court.",
 };
 export const viewport: Viewport = { themeColor: "#1b2a41" };
 

@@ -5,8 +5,8 @@ export const firm = {
   name: "TNR Law Associates",
   phone: "+91 00000 00000",
   email: "contact@tnrlaw.example",
-  address: "Office address to be confirmed",
-  hours: "Office hours to be confirmed",
+  address: "Bangalore, Karnataka",
+  hours: "Mon – Sat, 10 am – 6 pm",
   isPlaceholder: true,
 };
 

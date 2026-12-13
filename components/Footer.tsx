@@ -39,7 +39,7 @@ export default function Footer() {
         </div>
         <p className="border-t border-line pt-6 text-sm text-ink2 md:col-span-4">
           This website gives general information about the firm and is not legal advice. Reading it does not create an advocate-client relationship. © 2026 TNR Law Associates.
-          <span className="mt-2 block">Hero photo: &ldquo;High Court Of Telangana State&rdquo; by Kavali Chandrakanth KCK, <a href="https://commons.wikimedia.org/wiki/File:High_Court_Of_Telangana_State.jpg" className={l}>Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" className={l}>CC BY-SA 4.0</a>, cropped.</span>
+          <span className="mt-2 block">Photos: &ldquo;High Court of Karnataka&rdquo; by Kuskela, <a href="https://commons.wikimedia.org/wiki/File:High_Court_of_Karnataka.jpg" className={l}>Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/" className={l}>CC BY 3.0</a>. &ldquo;Vidhana Soudha (Bengaluru) &ndash; Panoramic view&rdquo; by iMahesh, <a href="https://commons.wikimedia.org/wiki/File:Vidhana_Soudha_(Bengaluru)_-_Panoramic_view.jpg" className={l}>Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" className={l}>CC BY-SA 4.0</a>. &ldquo;Lighting of Vidhana Soudha&rdquo; by Yashaswi.jayakumar, <a href="https://commons.wikimedia.org/wiki/File:Lighting_of_Vidhana_Soudha.jpg" className={l}>Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" className={l}>CC BY-SA 4.0</a>.</span>
         </p>
       </div>
     </footer>

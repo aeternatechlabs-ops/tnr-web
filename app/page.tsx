@@ -1,18 +1,27 @@
-import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Bell, CalendarDays, ChevronDown, Landmark, Layers, Phone, Quote, ShieldCheck } from "lucide-react";
+import { ArrowRight, Bell, Briefcase, Building2, CalendarDays, ChevronDown, House, Landmark, Layers, PenLine, Phone, Quote, Scale, ShieldCheck } from "lucide-react";
 import CourtLadder from "@/components/CourtLadder";
 import CtaBand from "@/components/CtaBand";
+import HeroCarousel from "@/components/HeroCarousel";
 import ReminderPhone from "@/components/ReminderPhone";
 import { areas, faq, journey, levels, reminders, stats, testimonials } from "@/lib/content";
 import { firm } from "@/lib/site";
-import court from "@/public/images/telangana-high-court.jpg";
+import CountUp from "@/components/CountUp";
 import { btn, btnAlt, wrap } from "@/lib/ui";
 
 const facts = [
-  { icon: Landmark, t: "Lower courts to the High Court" },
+  { icon: Landmark, t: "Lower courts to the Karnataka High Court" },
   { icon: Layers, t: "Court work and advisory work" },
   { icon: Bell, t: "Reminders before every hearing" },
+];
+
+const expertise = [
+  { icon: House, title: "Property Litigation", desc: "Title disputes, possession suits and partition matters argued from civil courts to the Karnataka High Court." },
+  { icon: Scale, title: "Legal Opinion", desc: "Written title opinions for buyers, sellers and lenders before a property transaction." },
+  { icon: PenLine, title: "Legal Drafting", desc: "Sale deeds, wills, gift deeds and power of attorney — drafted and explained clause by clause." },
+  { icon: Building2, title: "Corporate Drafting", desc: "Shareholder agreements, service contracts and employment policies for companies." },
+  { icon: Briefcase, title: "Non-Litigation", desc: "Legal notices, negotiation, mediation and settlement without going to court." },
+  { icon: Landmark, title: "High Court Practice", desc: "Appeals, revisions and writ petitions before the Karnataka High Court, Bangalore." },
 ];
 
 export default function Home() {
@@ -21,14 +30,14 @@ export default function Home() {
       <section className="bg-gradient-to-b from-white to-paper pb-14 pt-10 md:pb-20 md:pt-14">
         <div className={`${wrap} grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14`}>
           <div className="order-2 lg:order-1">
-            <p className="text-sm font-semibold uppercase tracking-[0.14em] text-brass">Hyderabad · Lower courts to the High Court</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.14em] text-brass">Bangalore · Lower courts to the Karnataka High Court</p>
             <h1 className="mt-3 max-w-[17ch]">Property disputes, opinions and drafting, handled by advocates.</h1>
             <p className="mt-5 max-w-[54ch] text-lg text-ink2">TNR Law Associates acts in property litigation and prepares legal opinions and documents. We appear from the lower courts to the High Court and remind you before every hearing.</p>
             <dl className="mt-8 flex flex-wrap gap-x-10 gap-y-5">
               {stats.map((s) => (
                 <div key={s.t} className="flex flex-col-reverse">
                   <dt className="text-xs font-semibold uppercase tracking-[0.12em] text-ink2">{s.t}</dt>
-                  <dd className="font-serif text-4xl leading-none text-brass">{s.n}</dd>
+                  <dd className="font-serif text-4xl leading-none text-brass"><CountUp end={s.end} suffix={s.suffix} /></dd>
                 </div>
               ))}
             </dl>
@@ -42,14 +51,7 @@ export default function Home() {
               ))}
             </ul>
           </div>
-          <figure className="hero-art relative order-1 lg:order-2">
-            <div className="absolute -inset-3 -z-10 rounded-[28px] bg-brassl md:-inset-5" aria-hidden />
-            <Image src={court} alt="The High Court of Telangana in Hyderabad, with its red domes rising above trees by the Musi river" priority placeholder="blur" sizes="(min-width: 1024px) 520px, 100vw" className="aspect-[4/3] w-full rounded-2xl object-cover object-[50%_25%] shadow-[0_20px_50px_-20px_rgba(27,42,65,0.35)] lg:aspect-[4/5]" />
-            <figcaption className="absolute bottom-3 left-3 flex items-center gap-2.5 rounded-lg bg-white/95 px-3 py-2 md:bottom-4 md:left-4 md:gap-3 md:rounded-xl md:px-4 md:py-3 shadow-lg backdrop-blur">
-              <span className="hidden size-10 place-items-center rounded-full bg-brassl text-brass md:grid"><Landmark className="size-5" aria-hidden /></span>
-              <span className="leading-tight"><span className="block font-semibold">High Court of Telangana</span><span className="text-xs text-ink2 md:text-sm">Hyderabad, where we appear</span></span>
-            </figcaption>
-          </figure>
+          <HeroCarousel />
         </div>
       </section>
 
@@ -158,6 +160,24 @@ export default function Home() {
               </details>
             ))}
           </div>
+        </div>
+      </section>
+
+      <section className="border-t border-line bg-white py-16 md:py-20">
+        <div className={wrap}>
+          <h2>What we are expert at</h2>
+          <p className="mt-3 max-w-[58ch] text-ink2">Five areas of work handled by one team — from a contested property suit to a company agreement.</p>
+          <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+            {expertise.map((e) => (
+              <li key={e.title} className="flex flex-col gap-4 rounded-2xl border border-line bg-paper p-6">
+                <span className="grid size-12 place-items-center rounded-full bg-brassl text-brass"><e.icon className="size-6" aria-hidden /></span>
+                <div>
+                  <h3 className="text-xl">{e.title}</h3>
+                  <p className="mt-1.5 text-ink2">{e.desc}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
