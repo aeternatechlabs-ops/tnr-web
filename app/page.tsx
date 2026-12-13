@@ -1,19 +1,11 @@
 import Link from "next/link";
-import { ArrowRight, Bell, Briefcase, Building2, CalendarDays, ChevronDown, House, Landmark, Layers, PenLine, Phone, Quote, Scale, ShieldCheck } from "lucide-react";
+import { ArrowRight, Bell, Briefcase, Building2, ChevronDown, House, Landmark, Layers, PenLine, Quote, Scale, ShieldCheck } from "lucide-react";
 import CourtLadder from "@/components/CourtLadder";
 import CtaBand from "@/components/CtaBand";
 import HeroCarousel from "@/components/HeroCarousel";
 import ReminderPhone from "@/components/ReminderPhone";
-import { areas, faq, journey, levels, reminders, stats, testimonials } from "@/lib/content";
-import { firm } from "@/lib/site";
-import CountUp from "@/components/CountUp";
-import { btn, btnAlt, wrap } from "@/lib/ui";
-
-const facts = [
-  { icon: Landmark, t: "Lower courts to the Karnataka High Court" },
-  { icon: Layers, t: "Court work and advisory work" },
-  { icon: Bell, t: "Reminders before every hearing" },
-];
+import { areas, faq, journey, levels, reminders, testimonials } from "@/lib/content";
+import { btnAlt, wrap } from "@/lib/ui";
 
 const expertise = [
   { icon: House, title: "Property Litigation", desc: "Title disputes, possession suits and partition matters argued from civil courts to the Karnataka High Court." },
@@ -27,33 +19,7 @@ const expertise = [
 export default function Home() {
   return (
     <>
-      <section className="bg-gradient-to-b from-white to-paper pb-14 pt-10 md:pb-20 md:pt-14">
-        <div className={`${wrap} grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14`}>
-          <div className="order-2 lg:order-1">
-            <p className="text-sm font-semibold uppercase tracking-[0.14em] text-brass">Bangalore · Lower courts to the Karnataka High Court</p>
-            <h1 className="mt-3 max-w-[17ch]">Property disputes, opinions and drafting, handled by advocates.</h1>
-            <p className="mt-5 max-w-[54ch] text-lg text-ink2">TNR Law Associates acts in property litigation and prepares legal opinions and documents. We appear from the lower courts to the High Court and remind you before every hearing.</p>
-            <dl className="mt-8 flex flex-wrap gap-x-10 gap-y-5">
-              {stats.map((s) => (
-                <div key={s.t} className="flex flex-col-reverse">
-                  <dt className="text-xs font-semibold uppercase tracking-[0.12em] text-ink2">{s.t}</dt>
-                  <dd className="font-serif text-4xl leading-none text-brass"><CountUp end={s.end} suffix={s.suffix} /></dd>
-                </div>
-              ))}
-            </dl>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/appointment" className={btn}><CalendarDays className="size-5" aria-hidden /> Book an appointment</Link>
-              <a href={`tel:${firm.phone.replace(/\s/g, "")}`} className={btnAlt}><Phone className="size-5" aria-hidden /> Call {firm.phone}</a>
-            </div>
-            <ul className="mt-8 grid gap-3 border-t border-line pt-6 sm:grid-cols-3">
-              {facts.map((f) => (
-                <li key={f.t} className="flex items-start gap-3 text-[0.97rem]"><f.icon className="mt-0.5 size-6 shrink-0 text-brass" aria-hidden /> {f.t}</li>
-              ))}
-            </ul>
-          </div>
-          <HeroCarousel />
-        </div>
-      </section>
+      <HeroCarousel />
 
       <section className="border-y border-line bg-white py-16 md:py-20">
         <div className={`${wrap} grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16`}>
