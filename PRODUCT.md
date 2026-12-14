@@ -26,7 +26,8 @@ Indian legal practice (Advocates Act; Bar Council of India Rule 36 restricts sol
 - Appointment form posts to `/api/enquiries` (validation only; persistence is a later step). Indian mobile validation.
 - Rule-based website assistant (chat) answering general questions; never gives legal advice.
 - Stack: Next.js 16.5 (App Router, cacheComponents), React 19.3, Tailwind 4.3, lucide-react.
-- **Inferred for the demo, not confirmed:** city Hyderabad (Telangana High Court), phone, email, address, office hours, advocate names. Marked as sample details on the site.
+- **Confirmed by the CEO (2026-12-13):** the firm is in Bangalore and its High Court is the Karnataka High Court. Hero carousel has 4 slides: 3 in English (company profile) and 1 in Kannada (Vidhana Soudha). "What We Are Expert At" and the team section follow the reference site reddylaw.in.
+- **Inferred for the demo, not confirmed:** phone, email, address, office hours, advocate names and team photos (stock photos, to be swapped for real ones). Marked as sample details on the site.
 
 ## Brand Commitments
 - Name: TNR Law Associates. Tagline used so far: "Advocates and legal consultants".

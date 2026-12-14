@@ -13,6 +13,7 @@
   --color-sage: #dce8e1;
   --font-sans: var(--font-body);
   --font-serif: var(--font-head);
+  --font-kn: var(--font-kannada), var(--font-body), sans-serif;
 }
 
 /* Base styles live in the base layer so Tailwind utilities (text-2xl etc.) can override them. */
@@ -32,9 +33,11 @@
 /* One entrance: the hero illustration settles in on first load. */
 @keyframes settle { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 .hero-art { animation: settle 0.7s ease-out both; }
+.hero-text { animation: settle 0.55s ease-out both; }
+.font-kn { font-family: var(--font-kannada), var(--font-body), sans-serif; letter-spacing: 0; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .hero-art { animation: none; }
+  .hero-art, .hero-text { animation: none; }
   * { transition: none !important; }
 }

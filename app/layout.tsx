@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
-import { body, head } from "@/lib/fonts";
+import { body, head, kannada } from "@/lib/fonts";
 import { site } from "@/lib/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -16,7 +16,7 @@ export const viewport: Viewport = { themeColor: "#1b2a41" };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className={`${head.variable} ${body.variable} h-full antialiased`}>
+    <html lang="en" className={`${head.variable} ${body.variable} ${kannada.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col">
         <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded focus:bg-white focus:p-3">Skip to content</a>
         <Header />
