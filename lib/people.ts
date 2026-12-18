@@ -1,8 +1,8 @@
 import type { StaticImageData } from "next/image";
-import advocate1 from "@/public/images/team/advocate-1.jpg";
-import advocate2 from "@/public/images/team/advocate-2.jpg";
-import advocate3 from "@/public/images/team/advocate-3.jpg";
-import advocate4 from "@/public/images/team/advocate-4.jpg";
+import advocate1 from "@/public/images/supplied/team-1.png";
+import advocate2 from "@/public/images/supplied/team-2.png";
+import advocate3 from "@/public/images/supplied/team-3.png";
+import advocate4 from "@/public/images/supplied/team-4.png";
 
 export type Person = { role: string; focus: string; photo: StaticImageData };
 

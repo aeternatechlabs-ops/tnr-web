@@ -1,15 +1,15 @@
-@import "tailwindcss";
+﻿@import "tailwindcss";
 
 @theme inline {
-  --color-ink: #1b2a41;
-  --color-ink-deep: #0f1a2b;
-  --color-ink2: #46556b;
+  --color-ink: #4a2430;
+  --color-ink-deep: #2f121b;
+  --color-ink2: #6b4f58;
   --color-brass: #8a5a14;
   --color-brass-soft: #c79a4a;
   --color-brassl: #f3ebdd;
-  --color-paper: #f7f9fc;
-  --color-line: #d8dfe9;
-  --color-mist: #eaf0f7;
+  --color-paper: #fbf8f7;
+  --color-line: #e5d9db;
+  --color-mist: #f4ecec;
   --color-sage: #dce8e1;
   --font-sans: var(--font-body);
   --font-serif: var(--font-head);
@@ -34,6 +34,8 @@
 @keyframes settle { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 .hero-art { animation: settle 0.7s ease-out both; }
 .hero-text { animation: settle 0.55s ease-out both; }
+@keyframes hero-fill { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+.hero-progress { animation-name: hero-fill; animation-timing-function: linear; animation-fill-mode: forwards; }
 .font-kn { font-family: var(--font-kannada), var(--font-body), sans-serif; letter-spacing: 0; }
 
 @media (prefers-reduced-motion: reduce) {

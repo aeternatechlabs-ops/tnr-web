@@ -1,4 +1,4 @@
-import { reminders } from "@/lib/content";
+﻿import { reminders } from "@/lib/content";
 
 const samples = [
   "Your next hearing is fixed for 14 March. Court and time are in your case file.",
@@ -8,7 +8,7 @@ const samples = [
 
 export default function ReminderPhone() {
   return (
-    <figure className="mx-auto w-full max-w-[340px] rounded-[2rem] border-[3px] border-ink bg-white p-4 shadow-[0_18px_40px_-24px_rgba(27,42,65,0.45)]">
+    <figure className="mx-auto w-full max-w-[340px] rounded-[2rem] border-[3px] border-ink bg-white p-4 shadow-[0_18px_40px_-24px_rgba(74,36,48,0.45)]">
       <div className="mx-auto mb-4 h-1.5 w-16 rounded-full bg-line" aria-hidden />
       <ol className="grid gap-3">
         {samples.map((s, i) => (

@@ -1,27 +1,27 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Bell, Check, ChevronDown, Quote, ShieldCheck } from "lucide-react";
-import CourtLadder from "@/components/CourtLadder";
 import CtaBand from "@/components/CtaBand";
 import HeroCarousel from "@/components/HeroCarousel";
-import ReminderPhone from "@/components/ReminderPhone";
 import { areas, faq, journey, levels, reminders, testimonials } from "@/lib/content";
 import { team } from "@/lib/people";
 import { btnAlt, wrap } from "@/lib/ui";
-import highCourtCard from "@/public/images/expertise/high-court.jpg";
-import propertyCard from "@/public/images/expertise/property.jpg";
-import opinionCard from "@/public/images/expertise/opinion.jpg";
-import draftingCard from "@/public/images/expertise/drafting.jpg";
-import corporateCard from "@/public/images/expertise/corporate.jpg";
-import nonLitigationCard from "@/public/images/expertise/non-litigation.jpg";
-import vidhanaPanorama from "@/public/images/sections/vidhana-panorama.jpg";
+import highCourtCard from "@/public/images/supplied/high-court-practice.png";
+import propertyCard from "@/public/images/supplied/property-litigation.png";
+import opinionCard from "@/public/images/supplied/legal-opinion.png";
+import draftingCard from "@/public/images/supplied/legal-drafting.png";
+import corporateCard from "@/public/images/supplied/corporate-drafting.png";
+import nonLitigationCard from "@/public/images/supplied/non-litigation.png";
+import courtFacade from "@/public/images/supplied/karnataka-high-court.png";
+import courtHierarchy from "@/public/images/supplied/court-hierarchy.png";
+import hearingPhone from "@/public/images/supplied/hearing-updates-phone.png";
 
 const cardImages = {
-  "property-litigation": { img: propertyCard, alt: "A small model house with keys on a wooden table" },
-  "legal-opinion": { img: opinionCard, alt: "Shelves of bound law books" },
-  "legal-drafting": { img: draftingCard, alt: "A hand signing a document with a pen" },
-  "corporate-drafting": { img: corporateCard, alt: "Glass office towers against a blue sky" },
-  "non-litigation": { img: nonLitigationCard, alt: "Two people reviewing papers beside a law book" },
+  "property-litigation": { img: propertyCard, alt: "Indian advocate reviewing property documents and plans" },
+  "legal-opinion": { img: opinionCard, alt: "Lawyer examining documents at a desk" },
+  "legal-drafting": { img: draftingCard, alt: "Advocate signing legal documents" },
+  "corporate-drafting": { img: corporateCard, alt: "Legal professionals reviewing documents together" },
+  "non-litigation": { img: nonLitigationCard, alt: "Advocate consulting with clients in an office" },
 } as const;
 
 type Expertise = { href: string; title: string; desc: string; offers: string[]; img: typeof propertyCard; alt: string };
@@ -37,7 +37,7 @@ const expertise: Expertise[] = [
     desc: "Appeals, revisions and writ petitions before the Karnataka High Court in Bangalore.",
     offers: ["Regular and miscellaneous first appeals", "Revision and writ petitions", "Interim relief and stay applications"],
     img: highCourtCard,
-    alt: "The red facade of the Karnataka High Court building in Bangalore",
+    alt: "Karnataka High Court building seen through its gardens",
   },
 ];
 
@@ -82,13 +82,13 @@ export default function Home() {
       <section aria-labelledby="bangalore-heading">
         <figure className="relative">
           <Image
-            src={vidhanaPanorama}
-            alt="Vidhana Soudha, Bangalore, photographed straight on: the granite neo-Dravidian seat of the Karnataka legislature with its central dome, portico and corner towers"
+            src={courtFacade}
+            alt="The red facade of the Karnataka High Court in Bangalore"
             sizes="100vw"
             className="aspect-[4/3] w-full object-cover object-[50%_35%] sm:aspect-[16/9] lg:aspect-[3/1]"
           />
           <figcaption className="absolute bottom-3 right-4 rounded bg-black/55 px-2.5 py-1 text-xs text-white backdrop-blur">
-            Vidhana Soudha, Bangalore
+            Karnataka High Court, Bangalore
           </figcaption>
         </figure>
         <div className={`${wrap} grid gap-8 py-14 md:py-16 lg:grid-cols-[1fr_1.1fr] lg:gap-16`}>
@@ -129,7 +129,7 @@ export default function Home() {
 
       <section className="py-16 md:py-20">
         <div className={`${wrap} grid items-center gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:gap-16`}>
-          <CourtLadder />
+          <Image src={courtHierarchy} alt="Three steps showing lower courts, district and sessions courts, and the High Court" sizes="(min-width: 1024px) 560px, 100vw" className="h-auto w-full rounded-2xl" />
           <div>
             <h2>One firm at every level of court</h2>
             <p className="mt-4 max-w-[52ch] text-ink2">A matter often moves upward. Because we appear at each level, your file and your advocate stay with you through an appeal.</p>
@@ -156,7 +156,7 @@ export default function Home() {
               ))}
             </ol>
           </div>
-          <ReminderPhone />
+          <Image src={hearingPhone} alt="Case updates shown on a phone with reminders for the date set, the next day and 48 hours before a hearing" sizes="(min-width: 1024px) 420px, 80vw" className="mx-auto h-auto w-full max-w-[340px] lg:max-w-[420px]" />
         </div>
       </section>
 

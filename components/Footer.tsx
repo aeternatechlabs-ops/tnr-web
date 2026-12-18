@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Clock, Mail, MapPin, Phone } from "lucide-react";
-import { LogoMark } from "@/components/Logo";
+import { Logo } from "@/components/Logo";
 import { areas } from "@/lib/content";
 import { firm } from "@/lib/site";
 import { wrap } from "@/lib/ui";
@@ -17,7 +17,7 @@ export default function Footer() {
     <footer className="mt-auto border-t-4 border-brass-soft bg-mist py-14">
       <div className={`${wrap} grid gap-10 md:grid-cols-[1.3fr_1fr_1fr_1.2fr]`}>
         <div>
-          <div className="flex items-center gap-3"><LogoMark /><span className="font-serif text-xl">TNR Law Associates</span></div>
+          <Logo className="h-32 w-auto -ml-2" />
           <p className="mt-4 max-w-[34ch] text-ink2">Property litigation, legal opinion and drafting, from the lower courts to the High Court.</p>
         </div>
         <div>
@@ -39,7 +39,7 @@ export default function Footer() {
         </div>
         <p className="border-t border-line pt-6 text-sm text-ink2 md:col-span-4">
           This website gives general information about the firm and is not legal advice. Reading it does not create an advocate-client relationship. © 2026 TNR Law Associates.
-          <span className="mt-2 block">Photos: &ldquo;High Court Of Karnataka In Bengaluru&rdquo; by Vivek Urs and &ldquo;Karnataka High Court &ndash; June 2019&rdquo; by Rehman Abubakr, <a href="https://commons.wikimedia.org/wiki/Category:Karnataka_High_Court" className={l}>Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" className={l}>CC BY-SA 4.0</a>. Vidhana Soudha panorama and portico by iMahesh, <a href="https://commons.wikimedia.org/wiki/Category:Vidhana_Soudha" className={l}>Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" className={l}>CC BY-SA 4.0</a>. &ldquo;Vidhana Soudha, 14 February 2022&rdquo; by Wilhelm Tell DCCXLVI, CC0. Chambers photo by kaboompics, hero consultation and advocate photos by Pavel Danilyuk, and the law-book photo by Mikhail Nilov, <a href="https://www.pexels.com" className={l}>Pexels</a>. Remaining stock photos from <a href="https://unsplash.com" className={l}>Unsplash</a>.</span>
+          <span className="mt-2 block">Photos: &ldquo;High Court Of Karnataka In Bengaluru&rdquo; by Vivek Urs and &ldquo;Karnataka High Court &ndash; June 2019&rdquo; by Rehman Abubakr, <a href="https://commons.wikimedia.org/wiki/Category:Karnataka_High_Court" className={l}>Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" className={l}>CC BY-SA 4.0</a>. Vidhana Soudha panorama and portico by iMahesh, <a href="https://commons.wikimedia.org/wiki/Category:Vidhana_Soudha" className={l}>Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" className={l}>CC BY-SA 4.0</a>. &ldquo;Vidhana Soudha, 14 February 2022&rdquo; by Wilhelm Tell DCCXLVI, CC0. The law-book photo is by Mikhail Nilov, <a href="https://www.pexels.com" className={l}>Pexels</a>. Remaining stock photos are from <a href="https://unsplash.com" className={l}>Unsplash</a>. Advocate, consultation and drafting images supplied by the firm.</span>
         </p>
       </div>
     </footer>

@@ -6,7 +6,7 @@ import PageIntro from "@/components/PageIntro";
 import { commitments, journey } from "@/lib/content";
 import { wrap } from "@/lib/ui";
 import { team } from "@/lib/people";
-import vidhanaSoudha from "@/public/images/sections/vidhana-portico.jpg";
+import courtFacade from "@/public/images/supplied/karnataka-high-court.png";
 
 export const metadata: Metadata = { title: "About", description: "How a matter runs at TNR Law Associates and what the firm commits to. Based in Bangalore, Karnataka." };
 
@@ -18,13 +18,13 @@ export default function About() {
         <div className={`${wrap} grid items-center gap-10 lg:grid-cols-2 lg:gap-16`}>
           <figure className="overflow-hidden rounded-2xl">
             <Image
-              src={vidhanaSoudha}
-              alt="Vidhana Soudha, Bangalore: the central dome and columned portico of the Karnataka state legislature building"
+              src={courtFacade}
+              alt="The red facade of the Karnataka High Court in Bangalore"
               placeholder="blur"
               sizes="(min-width: 1024px) 560px, 100vw"
-              className="aspect-[4/3] w-full object-cover object-[50%_30%]"
+              className="aspect-[16/9] w-full object-cover"
             />
-            <figcaption className="mt-2 text-sm text-ink2">Vidhana Soudha, Bangalore, the seat of the Karnataka legislature.</figcaption>
+            <figcaption className="mt-2 text-sm text-ink2">Karnataka High Court, Bangalore.</figcaption>
           </figure>
           <div>
             <h2>Our commitments</h2>

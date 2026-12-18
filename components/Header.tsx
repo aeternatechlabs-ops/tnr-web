@@ -36,8 +36,8 @@ export default function Header() {
       </div>
       <div className={`${wrap} flex min-h-[72px] items-center justify-between gap-4`}>
         <Link href="/" onClick={close} className="flex items-center gap-3" aria-label={`${firm.name} home`}>
-          <LogoMark />
-          <span className="font-serif text-xl font-medium leading-none tracking-tight">TNR Law Associates<span className="mt-1 block font-sans text-xs font-normal text-ink2">Advocates and legal consultants</span></span>
+          <LogoMark className="h-14 w-auto md:h-16" />
+          <span className="border-l border-line pl-3 font-serif text-lg font-medium leading-none tracking-wide text-ink md:text-xl">LAW ASSOCIATES<span className="mt-1.5 block font-sans text-[0.7rem] font-normal tracking-normal text-ink2">Advocates and legal consultants</span></span>
         </Link>
         <button className="rounded-md border border-line p-2.5 md:hidden" aria-expanded={open} aria-controls="nav" onClick={() => setOpen(!open)}>
           {open ? <X aria-hidden /> : <Menu aria-hidden />}

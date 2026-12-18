@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { CalendarDays, Clock, Mail, MapPin, Phone } from "lucide-react";
 import PageIntro from "@/components/PageIntro";
@@ -32,7 +32,7 @@ export default function Contact() {
             {firm.isPlaceholder && <p className="mt-4 text-sm text-ink2">These are demo details. The firm will confirm the real ones before launch.</p>}
             <Link href="/appointment" className={`${btn} mt-6`}><CalendarDays className="size-5" aria-hidden /> Book an appointment</Link>
           </div>
-          <div role="img" aria-label="Map placeholder" className="grid min-h-[320px] place-items-center rounded-2xl border border-dashed border-[#8a97aa] bg-mist p-6 text-center text-ink2">
+          <div role="img" aria-label="Map placeholder" className="grid min-h-[320px] place-items-center rounded-2xl border border-dashed border-[#9c8890] bg-mist p-6 text-center text-ink2">
             <div><MapPin className="mx-auto size-10 text-brass" aria-hidden /><p className="mt-3 font-semibold text-ink">Map to be added</p><p>An embedded map goes here once the office address is confirmed.</p></div>
           </div>
         </div>

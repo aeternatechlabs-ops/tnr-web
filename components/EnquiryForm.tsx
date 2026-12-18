@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useRef, useState } from "react";
 import { Check, CircleAlert, CircleCheck } from "lucide-react";
 import { areas } from "@/lib/content";
@@ -50,7 +50,7 @@ export default function EnquiryForm({ defaultArea = "" }: { defaultArea?: string
       </div>
       <label className={label}>Short message (optional)<textarea name="msg" rows={4} className={field} /></label>
       <label className="flex items-start gap-3 font-normal">
-        <input name="consent" type="checkbox" className="mt-1.5 size-5 accent-[#1b2a41]" />
+        <input name="consent" type="checkbox" className="mt-1.5 size-5 accent-[#4a2430]" />
         <span>I agree that TNR Law Associates may use these details to contact me about this enquiry.</span>
       </label>
       {err && <p role="alert" className="flex items-start gap-2 rounded-md bg-[#fdecec] p-3 text-[#9b1c1c]"><CircleAlert className="mt-0.5 size-5 shrink-0" aria-hidden /> {err}</p>}

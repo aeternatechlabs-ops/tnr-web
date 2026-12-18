@@ -138,11 +138,3 @@ export const faq = [
   { q: "How will I hear about my hearing dates?", a: "After each hearing we record the next date and send you three reminders: the day it is set, the next day and 48 hours before." },
   { q: "Is the website assistant a lawyer?", a: "No. It answers general questions about the firm and helps you request an appointment. It does not give legal advice." },
 ];
-
-export const assistant: { q: string; a: string }[] = [
-  { q: "What do you handle?", a: "We handle property litigation, non-litigation matters, legal opinions, legal drafting and corporate drafting." },
-  { q: "How do I book?", a: "Use the appointment form. Our team will call you to confirm a time." },
-  { q: "Will I get hearing reminders?", a: "Yes. Once a hearing date is recorded, you get a reminder that day, the next day and 48 hours before the hearing." },
-  { q: "Which courts do you appear in?", a: "We appear from the lower courts to the High Court." },
-  { q: "Can you advise me here?", a: "No. This assistant cannot give legal advice. Please request an appointment to speak with an advocate." },
-];

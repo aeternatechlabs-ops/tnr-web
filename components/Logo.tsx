@@ -1,9 +1,9 @@
-export function LogoMark({ className = "size-10" }: { className?: string }) {
-  return (
-    <svg viewBox="0 0 40 40" className={className} aria-hidden>
-      <rect width="40" height="40" rx="8" fill="#1B2A41" />
-      <path d="M20 8v6M11 14h18M20 14v17M13 31h14" stroke="#C79A4A" strokeWidth="2" strokeLinecap="round" fill="none" />
-      <path d="M11 14l-4 9a4 3 0 0 0 8 0zM29 14l-4 9a4 3 0 0 0 8 0z" stroke="#fff" strokeWidth="1.6" strokeLinejoin="round" fill="none" />
-    </svg>
-  );
+import Image from "next/image";
+
+export function Logo({ className = "h-28 w-auto" }: { className?: string }) {
+  return <Image src="/tnr-logo.png" alt="TNR Law Associates, Trusted Legal Partners for Life and Business" width={900} height={693} className={className} />;
+}
+
+export function LogoMark({ className = "h-14 w-auto" }: { className?: string }) {
+  return <Image src="/tnr-mark.png" alt="" width={640} height={532} priority className={className} />;
 }
